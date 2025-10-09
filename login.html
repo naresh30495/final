@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Customer Login - Property Value Enhancer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <div class="navbar">
+    <a href="home.html">🏠 Home</a>
+    <a href="user.html">👤 Requirement</a>
+    <a href="feedback.html">💬 Feedback</a>
+    <a href="login.html">🔑 Login</a>
+  </div>
+
+  <div class="container">
+    <h2>Customer Login / Registration</h2>
+
+    <div class="card">
+      <form id="loginForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="text" id="location" placeholder="Location" required>
+        <input type="email" id="email" placeholder="Email" required>
+        
+        <div class="gender-options">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+
+        <input type="tel" id="phone" placeholder="Phone Number" required pattern="[0-9]{10}">
+        
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+    <div id="result" class="card"></div>
+  </div>
+</body>
+</html>

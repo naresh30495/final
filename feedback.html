@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feedback - Smart Enhancements</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="navbar">
+    <a href="home.html">🏠 Home</a>
+    <a href="user.html">👤 Requirement</a>
+    <a href="feedback.html">💬 Feedback</a>
+    <a href="login.html">🔑 Login</a>
+  </div>
+
+  <h1>💬 Share Your Feedback</h1>
+
+  <form id="feedbackForm" class="card">
+    <label><b>Name:</b></label><br>
+    <input type="text" id="fbName" required><br><br>
+
+    <label><b>Email:</b></label><br>
+    <input type="email" id="fbEmail" required><br><br>
+
+    <label><b>Your Feedback:</b></label><br>
+    <textarea id="fbComment" rows="4" required></textarea><br><br>
+
+    <button type="submit">Submit Feedback</button>
+  </form>
+
+  <div id="feedbackResult" class="card" style="margin-top:20px; display:none;"></div>
+</body>
+</html>
